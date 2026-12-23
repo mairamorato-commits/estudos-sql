@@ -1,4 +1,4 @@
 -- Introduction 
--- CodeDex
+-- CodéDex
 
 SELECT * FROM shows;
